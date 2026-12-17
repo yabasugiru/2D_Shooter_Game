@@ -318,6 +318,8 @@ Player& player,
                 }
             }
 
+            player.updateAnimation(dt);
+
             sf :: Vector2f movement({0.f, 0.f});
             if (sf :: Keyboard :: isKeyPressed(sf :: Keyboard :: Key :: W))
             {
